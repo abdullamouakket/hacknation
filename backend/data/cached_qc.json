@@ -1,0 +1,84 @@
+{
+  "Knocking down TP53 reduces apoptosis in human lung adenocarcinoma cells.": {
+    "novelty_badge": "Similar work",
+    "references": [
+      {
+        "title": "The TP53 pathway in cancer therapy: mechanisms and opportunities",
+        "authors": "Brown et al.",
+        "year": 2019,
+        "doi": "10.1038/s41568-019-0180-2",
+        "relevance_note": "Cached sample: TP53 and apoptosis in carcinoma models."
+      },
+      {
+        "title": "Lung adenocarcinoma cell lines as models for precision oncology",
+        "authors": "Garnett et al.",
+        "year": 2012,
+        "doi": "10.1038/nature11047",
+        "relevance_note": "Cached sample: lung adenocarcinoma cell systems."
+      },
+      {
+        "title": "Apoptosis assays in adherent cancer cell culture",
+        "authors": "Reed et al.",
+        "year": 2004,
+        "doi": "10.1016/S0091-679X(06)66018-3",
+        "relevance_note": "Cached sample: measuring apoptosis in culture."
+      }
+    ]
+  },
+  "IL-6 secretion increases in lipopolysaccharide stimulated macrophages.": {
+    "novelty_badge": "Similar work",
+    "references": [
+      {
+        "title": "IL-6 regulation in innate immune cells",
+        "authors": "Scheller et al.",
+        "year": 2011,
+        "doi": "10.1186/ar3466",
+        "relevance_note": "Cached sample: IL-6 cytokine biology."
+      },
+      {
+        "title": "Macrophage activation by LPS: signaling pathways",
+        "authors": "Lu et al.",
+        "year": 2008,
+        "doi": "10.1016/j.biocel.2007.12.006",
+        "relevance_note": "Cached sample: LPS-stimulated macrophages."
+      },
+      {
+        "title": "ELISA quantification of secreted cytokines from cultured macrophages",
+        "authors": "Schuurs et al.",
+        "year": 1993,
+        "doi": "10.1016/0022-1759(93)90208-9",
+        "relevance_note": "Cached sample: measuring secreted IL-6."
+      }
+    ]
+  },
+  "CRISPR knockout of BRCA1 sensitizes breast cancer cells to PARP inhibitors.": {
+    "novelty_badge": "Exact match",
+    "references": [
+      {
+        "title": "Synthetic lethality in BRCA-deficient tumors and PARP inhibition",
+        "authors": "Farmer et al.",
+        "year": 2005,
+        "doi": "10.1038/nature03484",
+        "relevance_note": "Cached sample: BRCA loss and PARP inhibitor sensitivity."
+      },
+      {
+        "title": "CRISPR-Cas9 genome editing in cancer cell line models",
+        "authors": "Munoz et al.",
+        "year": 2016,
+        "doi": "10.1038/nprot.2016.095",
+        "relevance_note": "Cached sample: CRISPR knockout workflows."
+      },
+      {
+        "title": "BRCA1-deficient breast cancer: biology and therapy",
+        "authors": "Turner et al.",
+        "year": 2004,
+        "doi": "10.1038/nrc1290",
+        "relevance_note": "Cached sample: BRCA1 in breast cancer."
+      }
+    ]
+  },
+  "Overexpression of GFP does not alter proliferation kinetics in HEK293 cells.": {
+    "novelty_badge": "Not found",
+    "references": []
+  }
+}

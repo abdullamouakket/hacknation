@@ -1,0 +1,1947 @@
+[
+  {
+    "id": "CAT-001",
+    "name": "DMEM, high glucose, GlutaMAX Supplement, pyruvate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "11995040",
+    "unit": "500 mL",
+    "price_usd": 45.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "DMEM",
+      "media"
+    ]
+  },
+  {
+    "id": "CAT-002",
+    "name": "Fetal Bovine Serum, qualified, heat inactivated",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "10082147",
+    "unit": "500 mL",
+    "price_usd": 520.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "FBS",
+      "serum"
+    ]
+  },
+  {
+    "id": "CAT-003",
+    "name": "Trypsin-EDTA (0.25%), phenol red",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "25200056",
+    "unit": "100 mL",
+    "price_usd": 28.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "trypsin",
+      "dissociation"
+    ]
+  },
+  {
+    "id": "CAT-004",
+    "name": "Penicillin-Streptomycin (10,000 U/mL)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "15140122",
+    "unit": "100 mL",
+    "price_usd": 15.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "antibiotic"
+    ]
+  },
+  {
+    "id": "CAT-005",
+    "name": "Opti-MEM I Reduced Serum Medium",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "31985062",
+    "unit": "500 mL",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "transfection"
+    ]
+  },
+  {
+    "id": "CAT-006",
+    "name": "L-Glutamine (200 mM)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "25030081",
+    "unit": "100 mL",
+    "price_usd": 22.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "glutamine"
+    ]
+  },
+  {
+    "id": "CAT-007",
+    "name": "RPMI 1640 Medium, GlutaMAX Supplement",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "61870036",
+    "unit": "500 mL",
+    "price_usd": 38.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "RPMI"
+    ]
+  },
+  {
+    "id": "CAT-008",
+    "name": "MEM Non-Essential Amino Acids Solution (100X)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "11140050",
+    "unit": "100 mL",
+    "price_usd": 32.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "NEAA"
+    ]
+  },
+  {
+    "id": "CAT-009",
+    "name": "Sodium Pyruvate (100 mM)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "11360070",
+    "unit": "100 mL",
+    "price_usd": 18.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-010",
+    "name": "HEPES (1 M)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "15630080",
+    "unit": "100 mL",
+    "price_usd": 24.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-011",
+    "name": "Phosphate Buffered Saline (1X), pH 7.4",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "10010023",
+    "unit": "500 mL",
+    "price_usd": 12.0,
+    "category": "reagent",
+    "tags": [
+      "PBS",
+      "buffer",
+      "wash"
+    ]
+  },
+  {
+    "id": "CAT-012",
+    "name": "DPBS, no calcium, no magnesium",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "14190144",
+    "unit": "500 mL",
+    "price_usd": 11.0,
+    "category": "reagent",
+    "tags": [
+      "PBS",
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-013",
+    "name": "Lipofectamine 3000 Transfection Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "L3000001",
+    "unit": "1.5 mL",
+    "price_usd": 420.0,
+    "category": "kit",
+    "tags": [
+      "transfection",
+      "DNA"
+    ]
+  },
+  {
+    "id": "CAT-014",
+    "name": "Lipofectamine RNAiMAX Transfection Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "13778150",
+    "unit": "1.5 mL",
+    "price_usd": 380.0,
+    "category": "kit",
+    "tags": [
+      "transfection",
+      "RNAi"
+    ]
+  },
+  {
+    "id": "CAT-015",
+    "name": "TRIzol Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "15596026",
+    "unit": "100 mL",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "RNA",
+      "extraction"
+    ]
+  },
+  {
+    "id": "CAT-016",
+    "name": "PureLink RNA Mini Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "12183018A",
+    "unit": "50 preps",
+    "price_usd": 285.0,
+    "category": "kit",
+    "tags": [
+      "RNA",
+      "extraction"
+    ]
+  },
+  {
+    "id": "CAT-017",
+    "name": "RevertAid First Strand cDNA Synthesis Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "K1622",
+    "unit": "100 rxns",
+    "price_usd": 198.0,
+    "category": "kit",
+    "tags": [
+      "PCR",
+      "cDNA",
+      "RT"
+    ]
+  },
+  {
+    "id": "CAT-018",
+    "name": "PowerUp SYBR Green Master Mix",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A25742",
+    "unit": "5 mL",
+    "price_usd": 165.0,
+    "category": "reagent",
+    "tags": [
+      "PCR",
+      "qPCR",
+      "SYBR"
+    ]
+  },
+  {
+    "id": "CAT-019",
+    "name": "Taq DNA Polymerase, recombinant",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "EP0402",
+    "unit": "250 units",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "PCR",
+      "Taq"
+    ]
+  },
+  {
+    "id": "CAT-020",
+    "name": "dNTP Set (100 mM each)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "R0181",
+    "unit": "4 x 250 \u00b5L",
+    "price_usd": 62.0,
+    "category": "reagent",
+    "tags": [
+      "PCR",
+      "dNTP"
+    ]
+  },
+  {
+    "id": "CAT-021",
+    "name": "Platinum SuperFi II DNA Polymerase",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "14966005",
+    "unit": "100 rxns",
+    "price_usd": 285.0,
+    "category": "reagent",
+    "tags": [
+      "PCR",
+      "high fidelity"
+    ]
+  },
+  {
+    "id": "CAT-022",
+    "name": "GeneRuler 1 kb DNA Ladder",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "SM0311",
+    "unit": "250 \u00b5g",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "ladder"
+    ]
+  },
+  {
+    "id": "CAT-023",
+    "name": "SYBR Safe DNA Gel Stain",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "S33102",
+    "unit": "500 \u00b5L",
+    "price_usd": 78.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "stain"
+    ]
+  },
+  {
+    "id": "CAT-024",
+    "name": "UltraPure Agarose",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "16500100",
+    "unit": "500 g",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "agarose"
+    ]
+  },
+  {
+    "id": "CAT-025",
+    "name": "TAE Buffer (50X)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "B24710",
+    "unit": "1 L",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-026",
+    "name": "Novex Tris-Glycine SDS Running Buffer (10X)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "LC6675",
+    "unit": "1 L",
+    "price_usd": 38.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "CAT-027",
+    "name": "Novex Tris-Glycine SDS Sample Buffer (2X)",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "LC1676",
+    "unit": "10 mL",
+    "price_usd": 32.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "sample buffer"
+    ]
+  },
+  {
+    "id": "CAT-028",
+    "name": "NuPAGE 4-12% Bis-Tris Protein Gels, 1.0 mm",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "NP0321BOX",
+    "unit": "10 gels",
+    "price_usd": 185.0,
+    "category": "consumable",
+    "tags": [
+      "western blot",
+      "PAGE"
+    ]
+  },
+  {
+    "id": "CAT-029",
+    "name": "iBlot 2 Transfer Stacks, nitrocellulose, regular",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "IB23001",
+    "unit": "10 stacks",
+    "price_usd": 220.0,
+    "category": "consumable",
+    "tags": [
+      "western blot",
+      "transfer"
+    ]
+  },
+  {
+    "id": "CAT-030",
+    "name": "SuperSignal West Pico PLUS Chemiluminescent Substrate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "34580",
+    "unit": "500 mL",
+    "price_usd": 285.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ECL"
+    ]
+  },
+  {
+    "id": "CAT-031",
+    "name": "SuperSignal West Femto Maximum Sensitivity Substrate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "34095",
+    "unit": "100 mL",
+    "price_usd": 395.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ECL"
+    ]
+  },
+  {
+    "id": "CAT-032",
+    "name": "Pierce BCA Protein Assay Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "23225",
+    "unit": "500 assays",
+    "price_usd": 185.0,
+    "category": "kit",
+    "tags": [
+      "protein assay",
+      "BCA"
+    ]
+  },
+  {
+    "id": "CAT-033",
+    "name": "Pierce Rapid Gold BCA Protein Assay Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A53226",
+    "unit": "500 assays",
+    "price_usd": 210.0,
+    "category": "kit",
+    "tags": [
+      "protein assay"
+    ]
+  },
+  {
+    "id": "CAT-034",
+    "name": "Pierce Coomassie Plus Protein Assay Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "23238",
+    "unit": "1 L",
+    "price_usd": 165.0,
+    "category": "reagent",
+    "tags": [
+      "protein assay",
+      "Bradford"
+    ]
+  },
+  {
+    "id": "CAT-035",
+    "name": "PageRuler Plus Prestained Protein Ladder",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "26616",
+    "unit": "250 \u00b5L",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ladder"
+    ]
+  },
+  {
+    "id": "CAT-036",
+    "name": "Restore PLUS Western Blot Stripping Buffer",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "46430",
+    "unit": "500 mL",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "stripping"
+    ]
+  },
+  {
+    "id": "CAT-037",
+    "name": "Pierce 20X TBS Tween 20 Buffer",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "28360",
+    "unit": "500 mL",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "TBST"
+    ]
+  },
+  {
+    "id": "CAT-038",
+    "name": "StartingBlock (TBS) Blocking Buffer",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "37538",
+    "unit": "1 L",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "blocking"
+    ]
+  },
+  {
+    "id": "CAT-039",
+    "name": "Dynabeads Protein G for Immunoprecipitation",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "10004D",
+    "unit": "5 mL",
+    "price_usd": 385.0,
+    "category": "consumable",
+    "tags": [
+      "IP",
+      "beads"
+    ]
+  },
+  {
+    "id": "CAT-040",
+    "name": "Pierce Protein A/G Magnetic Agarose Beads",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "78609",
+    "unit": "5 mL",
+    "price_usd": 295.0,
+    "category": "consumable",
+    "tags": [
+      "IP",
+      "beads"
+    ]
+  },
+  {
+    "id": "CAT-041",
+    "name": "Human IL-6 Uncoated ELISA Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "88-7066-88",
+    "unit": "1 kit",
+    "price_usd": 385.0,
+    "category": "kit",
+    "tags": [
+      "ELISA",
+      "cytokine"
+    ]
+  },
+  {
+    "id": "CAT-042",
+    "name": "Human TNF-alpha Uncoated ELISA Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "88-7346-88",
+    "unit": "1 kit",
+    "price_usd": 395.0,
+    "category": "kit",
+    "tags": [
+      "ELISA"
+    ]
+  },
+  {
+    "id": "CAT-043",
+    "name": "Mouse IFN-gamma Uncoated ELISA Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "88-7314-88",
+    "unit": "1 kit",
+    "price_usd": 365.0,
+    "category": "kit",
+    "tags": [
+      "ELISA"
+    ]
+  },
+  {
+    "id": "CAT-044",
+    "name": "Pierce 1-Step Ultra TMB-ELISA Substrate Solution",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "34028",
+    "unit": "500 mL",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "ELISA",
+      "TMB"
+    ]
+  },
+  {
+    "id": "CAT-045",
+    "name": "Pierce Recombinant Protein A, Peroxidase Conjugated",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "29993",
+    "unit": "1 mg",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "ELISA",
+      "HRP"
+    ]
+  },
+  {
+    "id": "CAT-046",
+    "name": "Sorvall ST 8 Centrifuge",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "75007204",
+    "unit": "unit",
+    "price_usd": 8950.0,
+    "category": "equipment",
+    "tags": [
+      "centrifuge",
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-047",
+    "name": "Sorvall Legend XTR Centrifuge",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "75004525",
+    "unit": "unit",
+    "price_usd": 12450.0,
+    "category": "equipment",
+    "tags": [
+      "centrifuge"
+    ]
+  },
+  {
+    "id": "CAT-048",
+    "name": "Fiberlite F15-8x50cy Fixed Angle Rotor",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "75003624",
+    "unit": "unit",
+    "price_usd": 2850.0,
+    "category": "equipment",
+    "tags": [
+      "centrifuge",
+      "rotor"
+    ]
+  },
+  {
+    "id": "CAT-049",
+    "name": "Fiberlite F14-6x250y Fixed Angle Rotor",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "75005718",
+    "unit": "unit",
+    "price_usd": 3200.0,
+    "category": "equipment",
+    "tags": [
+      "centrifuge",
+      "rotor"
+    ]
+  },
+  {
+    "id": "CAT-050",
+    "name": "15 mL Conical Centrifuge Tubes, sterile",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "339650",
+    "unit": "500/cs",
+    "price_usd": 185.0,
+    "category": "consumable",
+    "tags": [
+      "centrifuge",
+      "tubes"
+    ]
+  },
+  {
+    "id": "CAT-051",
+    "name": "50 mL Conical Centrifuge Tubes, sterile",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "339652",
+    "unit": "500/cs",
+    "price_usd": 195.0,
+    "category": "consumable",
+    "tags": [
+      "centrifuge",
+      "tubes"
+    ]
+  },
+  {
+    "id": "CAT-052",
+    "name": "Microcentrifuge Tubes, 1.5 mL, sterile",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "3421",
+    "unit": "500/cs",
+    "price_usd": 42.0,
+    "category": "consumable",
+    "tags": [
+      "centrifuge",
+      "tubes"
+    ]
+  },
+  {
+    "id": "CAT-053",
+    "name": "Countess 3 Automated Cell Counter",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "AMQAX2000",
+    "unit": "unit",
+    "price_usd": 2850.0,
+    "category": "equipment",
+    "tags": [
+      "cell culture",
+      "counting"
+    ]
+  },
+  {
+    "id": "CAT-054",
+    "name": "Countess Cell Counting Chamber Slides",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "C10228",
+    "unit": "50 slides",
+    "price_usd": 125.0,
+    "category": "consumable",
+    "tags": [
+      "cell culture",
+      "counting"
+    ]
+  },
+  {
+    "id": "CAT-055",
+    "name": "EVOS M5000 Imaging System",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "AMF5000",
+    "unit": "unit",
+    "price_usd": 18500.0,
+    "category": "equipment",
+    "tags": [
+      "microscopy",
+      "imaging"
+    ]
+  },
+  {
+    "id": "CAT-056",
+    "name": "Phosphate Buffered Saline tablets",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P4417",
+    "unit": "pkg/50",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "PBS",
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-057",
+    "name": "Trizma base",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T1503",
+    "unit": "1 kg",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "Tris"
+    ]
+  },
+  {
+    "id": "CAT-058",
+    "name": "Trizma hydrochloride",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T3254",
+    "unit": "500 g",
+    "price_usd": 165.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "Tris-HCl"
+    ]
+  },
+  {
+    "id": "CAT-059",
+    "name": "Sodium chloride",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "S3014",
+    "unit": "1 kg",
+    "price_usd": 32.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "NaCl"
+    ]
+  },
+  {
+    "id": "CAT-060",
+    "name": "Potassium chloride",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P9333",
+    "unit": "500 g",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "KCl"
+    ]
+  },
+  {
+    "id": "CAT-061",
+    "name": "Magnesium chloride hexahydrate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "M2670",
+    "unit": "500 g",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "PCR"
+    ]
+  },
+  {
+    "id": "CAT-062",
+    "name": "Calcium chloride dihydrate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "C3306",
+    "unit": "500 g",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-063",
+    "name": "EDTA disodium salt dihydrate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "E5134",
+    "unit": "500 g",
+    "price_usd": 62.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "chelator"
+    ]
+  },
+  {
+    "id": "CAT-064",
+    "name": "Tween 20",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P7949",
+    "unit": "1 L",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "detergent",
+      "western blot"
+    ]
+  },
+  {
+    "id": "CAT-065",
+    "name": "Triton X-100",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T9284",
+    "unit": "1 L",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "detergent",
+      "lysis"
+    ]
+  },
+  {
+    "id": "CAT-066",
+    "name": "NP-40 Substitute",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "74385",
+    "unit": "100 mL",
+    "price_usd": 38.0,
+    "category": "reagent",
+    "tags": [
+      "detergent",
+      "lysis"
+    ]
+  },
+  {
+    "id": "CAT-067",
+    "name": "Glycine",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "G7126",
+    "unit": "1 kg",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "transfer buffer"
+    ]
+  },
+  {
+    "id": "CAT-068",
+    "name": "SDS, molecular biology grade",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "L3771",
+    "unit": "1 kg",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "SDS-PAGE",
+      "western blot"
+    ]
+  },
+  {
+    "id": "CAT-069",
+    "name": "Ammonium persulfate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A3678",
+    "unit": "100 g",
+    "price_usd": 28.0,
+    "category": "reagent",
+    "tags": [
+      "SDS-PAGE",
+      "APS"
+    ]
+  },
+  {
+    "id": "CAT-070",
+    "name": "TEMED",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T2251",
+    "unit": "100 mL",
+    "price_usd": 85.0,
+    "category": "reagent",
+    "tags": [
+      "SDS-PAGE",
+      "polymerization"
+    ]
+  },
+  {
+    "id": "CAT-071",
+    "name": "Acrylamide/Bis Solution, 40% (19:1)",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A9926",
+    "unit": "500 mL",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "SDS-PAGE"
+    ]
+  },
+  {
+    "id": "CAT-072",
+    "name": "2-Mercaptoethanol",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "M6250",
+    "unit": "100 mL",
+    "price_usd": 38.0,
+    "category": "reagent",
+    "tags": [
+      "reducing",
+      "sample buffer"
+    ]
+  },
+  {
+    "id": "CAT-073",
+    "name": "DTT, Cleland's reagent",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "D0632",
+    "unit": "5 g",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "reducing",
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-074",
+    "name": "Bovine Serum Albumin, fraction V",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A2153",
+    "unit": "100 g",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "BSA",
+      "blocking"
+    ]
+  },
+  {
+    "id": "CAT-075",
+    "name": "Skim milk powder",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "70166",
+    "unit": "1 kg",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "blocking",
+      "western blot"
+    ]
+  },
+  {
+    "id": "CAT-076",
+    "name": "Complete EDTA-free Protease Inhibitor Cocktail",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "11873580001",
+    "unit": "20 tablets",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "protease inhibitor",
+      "lysis"
+    ]
+  },
+  {
+    "id": "CAT-077",
+    "name": "Phosphatase Inhibitor Cocktail 2",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P5726",
+    "unit": "1 mL",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "phosphatase",
+      "lysis"
+    ]
+  },
+  {
+    "id": "CAT-078",
+    "name": "RIPA Buffer",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "R0278",
+    "unit": "100 mL",
+    "price_usd": 65.0,
+    "category": "reagent",
+    "tags": [
+      "lysis",
+      "western blot"
+    ]
+  },
+  {
+    "id": "CAT-079",
+    "name": "Laemmli Sample Buffer 2X",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "S3401",
+    "unit": "10 mL",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "sample buffer"
+    ]
+  },
+  {
+    "id": "CAT-080",
+    "name": "Ponceau S solution",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P7170",
+    "unit": "500 mL",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "stain"
+    ]
+  },
+  {
+    "id": "CAT-081",
+    "name": "Coomassie Brilliant Blue G-250",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "B0770",
+    "unit": "10 g",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "protein stain"
+    ]
+  },
+  {
+    "id": "CAT-082",
+    "name": "Hoechst 33342 trihydrochloride trihydrate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "B2261",
+    "unit": "100 mg",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "DNA stain",
+      "microscopy"
+    ]
+  },
+  {
+    "id": "CAT-083",
+    "name": "DMSO, sterile filtered",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "D2650",
+    "unit": "100 mL",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "cryopreservation",
+      "solvent"
+    ]
+  },
+  {
+    "id": "CAT-084",
+    "name": "Formaldehyde solution 37% (wt)",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "252549",
+    "unit": "500 mL",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "fixation",
+      "IHC"
+    ]
+  },
+  {
+    "id": "CAT-085",
+    "name": "Paraformaldehyde powder",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "158127",
+    "unit": "500 g",
+    "price_usd": 65.0,
+    "category": "reagent",
+    "tags": [
+      "fixation"
+    ]
+  },
+  {
+    "id": "CAT-086",
+    "name": "Triton X-100 for molecular biology",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T8787",
+    "unit": "500 mL",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "permeabilization"
+    ]
+  },
+  {
+    "id": "CAT-087",
+    "name": "Glycerol molecular biology grade",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "G5516",
+    "unit": "1 L",
+    "price_usd": 38.0,
+    "category": "reagent",
+    "tags": [
+      "cryoprotectant",
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-088",
+    "name": "Sucrose",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "S0389",
+    "unit": "1 kg",
+    "price_usd": 32.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "density"
+    ]
+  },
+  {
+    "id": "CAT-089",
+    "name": "HEPES sodium salt",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "H3784",
+    "unit": "250 g",
+    "price_usd": 85.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-090",
+    "name": "Sodium bicarbonate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "S5761",
+    "unit": "500 g",
+    "price_usd": 28.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "cell culture"
+    ]
+  },
+  {
+    "id": "CAT-091",
+    "name": "Tris Buffered Saline tablets, pH 7.4",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T5912",
+    "unit": "pkg/50",
+    "price_usd": 52.0,
+    "category": "reagent",
+    "tags": [
+      "TBS",
+      "buffer"
+    ]
+  },
+  {
+    "id": "CAT-092",
+    "name": "MOPS sodium salt",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "M9381",
+    "unit": "100 g",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "PAGE"
+    ]
+  },
+  {
+    "id": "CAT-093",
+    "name": "MES hydrate",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "M8250",
+    "unit": "100 g",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "PAGE"
+    ]
+  },
+  {
+    "id": "CAT-094",
+    "name": "Acetic acid glacial",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "695092",
+    "unit": "1 L",
+    "price_usd": 35.0,
+    "category": "reagent",
+    "tags": [
+      "buffer",
+      "electrophoresis"
+    ]
+  },
+  {
+    "id": "CAT-095",
+    "name": "Methanol, LC-MS grade",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "34860",
+    "unit": "1 L",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "fixative"
+    ]
+  },
+  {
+    "id": "CAT-096",
+    "name": "Isopropanol molecular biology grade",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "19516",
+    "unit": "1 L",
+    "price_usd": 32.0,
+    "category": "reagent",
+    "tags": [
+      "RNA",
+      "precipitation"
+    ]
+  },
+  {
+    "id": "CAT-097",
+    "name": "Chloroform stabilized with amylene",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "288306",
+    "unit": "1 L",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "RNA",
+      "extraction"
+    ]
+  },
+  {
+    "id": "CAT-098",
+    "name": "Proteinase K from Tritirachium album",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P2308",
+    "unit": "100 mg",
+    "price_usd": 85.0,
+    "category": "reagent",
+    "tags": [
+      "DNA",
+      "RNA",
+      "digestion"
+    ]
+  },
+  {
+    "id": "CAT-099",
+    "name": "RNase A from bovine pancreas",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "R6513",
+    "unit": "500 mg",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "RNA",
+      "DNase-free"
+    ]
+  },
+  {
+    "id": "CAT-100",
+    "name": "DNase I from bovine pancreas",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "DN25",
+    "unit": "200 mg",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "DNA",
+      "digestion"
+    ]
+  },
+  {
+    "id": "CAT-101",
+    "name": "Lysozyme from chicken egg white",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "L6876",
+    "unit": "10 g",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "lysis",
+      "bacterial"
+    ]
+  },
+  {
+    "id": "CAT-102",
+    "name": "T4 DNA Ligase from T4 phage infected E. coli",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "T3635",
+    "unit": "500 units",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "cloning",
+      "ligation"
+    ]
+  },
+  {
+    "id": "CAT-103",
+    "name": "Restriction endonuclease EcoRI from E. coli RY13",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "R1693",
+    "unit": "10000 units",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "cloning",
+      "restriction"
+    ]
+  },
+  {
+    "id": "CAT-104",
+    "name": "Restriction endonuclease HindIII from Haemophilus influenzae",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "R2260",
+    "unit": "10000 units",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "cloning",
+      "restriction"
+    ]
+  },
+  {
+    "id": "CAT-105",
+    "name": "AccuPrime Taq DNA Polymerase System",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "12346094",
+    "unit": "1000 reactions",
+    "price_usd": 285.0,
+    "category": "reagent",
+    "tags": [
+      "PCR",
+      "Taq"
+    ]
+  },
+  {
+    "id": "CAT-106",
+    "name": "SYBR Green I nucleic acid gel stain",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "S9430",
+    "unit": "500 \u00b5L",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "stain"
+    ]
+  },
+  {
+    "id": "CAT-107",
+    "name": "Ethidium bromide solution 10 mg/mL",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "E1510",
+    "unit": "10 mL",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "stain"
+    ]
+  },
+  {
+    "id": "CAT-108",
+    "name": "DNA loading dye 6X",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "D0428",
+    "unit": "1 mL",
+    "price_usd": 28.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis"
+    ]
+  },
+  {
+    "id": "CAT-109",
+    "name": "GeneRuler 100 bp Plus DNA Ladder",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "SM0313",
+    "unit": "50 \u00b5g",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "ladder"
+    ]
+  },
+  {
+    "id": "CAT-110",
+    "name": "GeneRuler Low Range DNA Ladder",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "SM1223",
+    "unit": "50 \u00b5g",
+    "price_usd": 55.0,
+    "category": "reagent",
+    "tags": [
+      "electrophoresis",
+      "ladder"
+    ]
+  },
+  {
+    "id": "CAT-111",
+    "name": "Novex Sharp Pre-Stained Protein Standard",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "LC5800",
+    "unit": "500 \u00b5L",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ladder"
+    ]
+  },
+  {
+    "id": "CAT-112",
+    "name": "Pierce ECL Western Blotting Substrate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "32106",
+    "unit": "250 mL",
+    "price_usd": 165.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ECL"
+    ]
+  },
+  {
+    "id": "CAT-113",
+    "name": "Pierce ECL Plus Western Blotting Substrate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "32132",
+    "unit": "250 mL",
+    "price_usd": 195.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "ECL"
+    ]
+  },
+  {
+    "id": "CAT-114",
+    "name": "Restore Western Blot Stripping Buffer",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "21059",
+    "unit": "500 mL",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "stripping"
+    ]
+  },
+  {
+    "id": "CAT-115",
+    "name": "Zeba Spin Desalting Columns 7K MWCO",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "89882",
+    "unit": "25 columns",
+    "price_usd": 185.0,
+    "category": "consumable",
+    "tags": [
+      "desalting",
+      "protein"
+    ]
+  },
+  {
+    "id": "CAT-116",
+    "name": "Slide-A-Lyzer Dialysis Cassette 10K MWCO",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "66380",
+    "unit": "10 cassettes",
+    "price_usd": 285.0,
+    "category": "consumable",
+    "tags": [
+      "dialysis",
+      "protein"
+    ]
+  },
+  {
+    "id": "CAT-117",
+    "name": "Amicon Ultra-15 Centrifugal Filter Unit 10K",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "UFC901024",
+    "unit": "24 pk",
+    "price_usd": 385.0,
+    "category": "consumable",
+    "tags": [
+      "concentration",
+      "protein"
+    ]
+  },
+  {
+    "id": "CAT-118",
+    "name": "Pierce HeLa Protein Extract",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "78501",
+    "unit": "500 \u00b5g",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "western blot",
+      "control"
+    ]
+  },
+  {
+    "id": "CAT-119",
+    "name": "Anti-beta Actin antibody [AC-15]",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A5441",
+    "unit": "200 \u00b5L",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "western blot",
+      "loading control"
+    ]
+  },
+  {
+    "id": "CAT-120",
+    "name": "Anti-GAPDH antibody",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "G9545",
+    "unit": "200 \u00b5L",
+    "price_usd": 165.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "western blot"
+    ]
+  },
+  {
+    "id": "CAT-121",
+    "name": "Anti-rabbit IgG, HRP-linked antibody",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A0545",
+    "unit": "2 mL",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "HRP",
+      "secondary"
+    ]
+  },
+  {
+    "id": "CAT-122",
+    "name": "Anti-mouse IgG, HRP-linked antibody",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "A4416",
+    "unit": "2 mL",
+    "price_usd": 125.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "HRP",
+      "secondary"
+    ]
+  },
+  {
+    "id": "CAT-123",
+    "name": "Anti-rabbit IgG, Alexa Fluor 488 conjugate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A-11008",
+    "unit": "0.5 mg",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "fluorescence"
+    ]
+  },
+  {
+    "id": "CAT-124",
+    "name": "Anti-mouse IgG, Alexa Fluor 568 conjugate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A-11004",
+    "unit": "0.5 mg",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "antibody",
+      "fluorescence"
+    ]
+  },
+  {
+    "id": "CAT-125",
+    "name": "Phalloidin, Alexa Fluor 488 conjugate",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A12379",
+    "unit": "300 units",
+    "price_usd": 285.0,
+    "category": "reagent",
+    "tags": [
+      "microscopy",
+      "F-actin"
+    ]
+  },
+  {
+    "id": "CAT-126",
+    "name": "DAPI dihydrochloride",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "D9542",
+    "unit": "10 mg",
+    "price_usd": 48.0,
+    "category": "reagent",
+    "tags": [
+      "microscopy",
+      "DNA"
+    ]
+  },
+  {
+    "id": "CAT-127",
+    "name": "ProLong Gold Antifade Mountant",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "P36934",
+    "unit": "10 mL",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "microscopy",
+      "mounting"
+    ]
+  },
+  {
+    "id": "CAT-128",
+    "name": "SlowFade Diamond Antifade Mountant",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "S36963",
+    "unit": "10 mL",
+    "price_usd": 195.0,
+    "category": "reagent",
+    "tags": [
+      "microscopy",
+      "mounting"
+    ]
+  },
+  {
+    "id": "CAT-129",
+    "name": "Fluoromount-G",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "00-4958-02",
+    "unit": "25 mL",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "microscopy",
+      "mounting"
+    ]
+  },
+  {
+    "id": "CAT-130",
+    "name": "Collagen I, rat tail",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A1048301",
+    "unit": "20 mL",
+    "price_usd": 185.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "matrix"
+    ]
+  },
+  {
+    "id": "CAT-131",
+    "name": "Matrigel Basement Membrane Matrix",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "356234",
+    "unit": "5 mL",
+    "price_usd": 385.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "3D"
+    ]
+  },
+  {
+    "id": "CAT-132",
+    "name": "Poly-D-lysine hydrobromide",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "P0899",
+    "unit": "50 mg",
+    "price_usd": 95.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "coating"
+    ]
+  },
+  {
+    "id": "CAT-133",
+    "name": "Gelatin from porcine skin",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "G1890",
+    "unit": "500 g",
+    "price_usd": 42.0,
+    "category": "reagent",
+    "tags": [
+      "cell culture",
+      "coating"
+    ]
+  },
+  {
+    "id": "CAT-134",
+    "name": "Dimethyl sulfoxide Hybri-Max",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "D2438",
+    "unit": "100 mL",
+    "price_usd": 52.0,
+    "category": "reagent",
+    "tags": [
+      "cryopreservation",
+      "DMSO"
+    ]
+  },
+  {
+    "id": "CAT-135",
+    "name": "Cell Freezing Medium-DMSO 1X",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "C6295",
+    "unit": "50 mL",
+    "price_usd": 85.0,
+    "category": "reagent",
+    "tags": [
+      "cryopreservation"
+    ]
+  },
+  {
+    "id": "CAT-136",
+    "name": "MTT Cell Proliferation Kit I",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "11465007001",
+    "unit": "1000 tests",
+    "price_usd": 285.0,
+    "category": "kit",
+    "tags": [
+      "viability",
+      "assay"
+    ]
+  },
+  {
+    "id": "CAT-137",
+    "name": "Cell Counting Kit-8 (WST-8)",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "96992",
+    "unit": "500 tests",
+    "price_usd": 185.0,
+    "category": "kit",
+    "tags": [
+      "viability",
+      "assay"
+    ]
+  },
+  {
+    "id": "CAT-138",
+    "name": "Lactate Dehydrogenase activity assay kit",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "MAK066",
+    "unit": "100 assays",
+    "price_usd": 225.0,
+    "category": "kit",
+    "tags": [
+      "cytotoxicity"
+    ]
+  },
+  {
+    "id": "CAT-139",
+    "name": "Caspase-3 Assay Kit, Colorimetric",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "CASP3C",
+    "unit": "25 assays",
+    "price_usd": 285.0,
+    "category": "kit",
+    "tags": [
+      "apoptosis"
+    ]
+  },
+  {
+    "id": "CAT-140",
+    "name": "Annexin V-FITC Apoptosis Detection Kit",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "APOPTEST-FITC",
+    "unit": "50 tests",
+    "price_usd": 385.0,
+    "category": "kit",
+    "tags": [
+      "apoptosis",
+      "flow"
+    ]
+  },
+  {
+    "id": "CAT-141",
+    "name": "Pierce Cell Surface Protein Isolation Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "89881",
+    "unit": "8 reactions",
+    "price_usd": 285.0,
+    "category": "kit",
+    "tags": [
+      "protein",
+      "surface"
+    ]
+  },
+  {
+    "id": "CAT-142",
+    "name": "Subcellular Protein Fractionation Kit for Cultured Cells",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "78840",
+    "unit": "50 extractions",
+    "price_usd": 385.0,
+    "category": "kit",
+    "tags": [
+      "fractionation"
+    ]
+  },
+  {
+    "id": "CAT-143",
+    "name": "Pierce Crosslink Immunoprecipitation Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "26147",
+    "unit": "25 reactions",
+    "price_usd": 325.0,
+    "category": "kit",
+    "tags": [
+      "IP",
+      "crosslink"
+    ]
+  },
+  {
+    "id": "CAT-144",
+    "name": "Dynabeads M-280 Streptavidin",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "11206D",
+    "unit": "2 mL",
+    "price_usd": 285.0,
+    "category": "consumable",
+    "tags": [
+      "IP",
+      "streptavidin"
+    ]
+  },
+  {
+    "id": "CAT-145",
+    "name": "Nitrocellulose membrane, 0.45 \u00b5m",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "Z377655",
+    "unit": "roll",
+    "price_usd": 125.0,
+    "category": "consumable",
+    "tags": [
+      "western blot",
+      "membrane"
+    ]
+  },
+  {
+    "id": "CAT-146",
+    "name": "PVDF membrane, 0.45 \u00b5m",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "IPVH00010",
+    "unit": "10 sheets",
+    "price_usd": 95.0,
+    "category": "consumable",
+    "tags": [
+      "western blot",
+      "membrane"
+    ]
+  },
+  {
+    "id": "CAT-147",
+    "name": "Whatman Grade 1 Chr Cellulose Chromatography Paper",
+    "supplier": "Sigma-Aldrich",
+    "catalog_number": "WHA3030917",
+    "unit": "100 sheets",
+    "price_usd": 48.0,
+    "category": "consumable",
+    "tags": [
+      "western blot",
+      "blotting paper"
+    ]
+  },
+  {
+    "id": "CAT-148",
+    "name": "GeneArt CRISPR Nuclease mRNA",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "A29378",
+    "unit": "20 \u00b5g",
+    "price_usd": 485.0,
+    "category": "reagent",
+    "tags": [
+      "CRISPR",
+      "gene editing"
+    ]
+  },
+  {
+    "id": "CAT-149",
+    "name": "Lipofectamine CRISPRMAX Cas9 Transfection Reagent",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "CMAX00003",
+    "unit": "0.3 mL",
+    "price_usd": 285.0,
+    "category": "kit",
+    "tags": [
+      "CRISPR",
+      "transfection"
+    ]
+  },
+  {
+    "id": "CAT-150",
+    "name": "Qubit dsDNA HS Assay Kit",
+    "supplier": "Thermo Fisher Scientific",
+    "catalog_number": "Q32851",
+    "unit": "100 assays",
+    "price_usd": 125.0,
+    "category": "kit",
+    "tags": [
+      "DNA",
+      "quantification"
+    ]
+  }
+]
